@@ -1,4 +1,4 @@
-# **Android App Template** - Darryl Mak
+# **Android App Template** - Compose List Exercise
 
 (Description):
 1. **Action 1** - *Action 1*
@@ -12,8 +12,8 @@
 - Android Studio:
 - Java/JDK Version:
 - •Android SDK
-    - Compile SDK:  
-    - Minimum SDK:  
+  - Compile SDK:
+  - Minimum SDK:
 - Gradle Version: 
 
 #### Open & Run Project
@@ -24,37 +24,3 @@
 5. run unit tests with `./gradlew clean testDebugUnitTest`
 
 ## Technical Details
-
-### Architecture
-**MVVM** architecture
-- Clear separation of concerns between UI, domain, and data layers
-
-### UI
-- **Jetpack Compose**
-- Proper loading, error, and empty states
-
-### Networking
-- Integrate with [API](**insert api here**)
-- Handle network errors gracefully.
-- Proper error messages for the user.
-
-### Modularization
-- Maintain proper dependency direction
-- Keep modules focused and single-purpose.
-
-### Testing
-- Includes unit tests for ViewModels and Repositories
-
-### Build Configuration
-- Debug and release build types are configured
-- ProGuard/R8 is enabled for release builds
-
----
-
-## API Reference
-**Base URL:** `insert base url`
-
-| Endpoint                     | Description | Example |
-|------------------------------|---------|--------|
-| `ex1`                        | | N/A |
-| `ex2`                        | |  |
